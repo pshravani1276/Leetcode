@@ -68,12 +68,12 @@ The topic index below is maintained by LeetHub.
 ---
 
 <!---LeetCode Topics Start-->
-
 # LeetCode Topics
 ## Hash Table
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/pshravani1276/Leetcode/tree/main/0013-roman-to-integer) |
+| [2262-total-appeal-of-a-string](https://github.com/pshravani1276/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/pshravani1276/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Math
 |  |
@@ -88,6 +88,7 @@ The topic index below is maintained by LeetHub.
 | [0301-remove-invalid-parentheses](https://github.com/pshravani1276/Leetcode/tree/main/0301-remove-invalid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pshravani1276/Leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pshravani1276/Leetcode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2262-total-appeal-of-a-string](https://github.com/pshravani1276/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/pshravani1276/Leetcode/tree/main/3863-minimum-operations-to-sort-a-string) |
 ## Array
 |  |
@@ -108,6 +109,7 @@ The topic index below is maintained by LeetHub.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/pshravani1276/Leetcode/tree/main/0053-maximum-subarray) |
+| [2262-total-appeal-of-a-string](https://github.com/pshravani1276/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Stack
 |  |
 | ------- |
